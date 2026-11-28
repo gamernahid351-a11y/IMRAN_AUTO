@@ -1,0 +1,6 @@
+Flask
+flask-cors
+telethon
+requests
+aiohttp
+python-dotenv
